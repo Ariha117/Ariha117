@@ -223,6 +223,33 @@ def refresh_readme():
     readme.write_text(content, encoding="utf-8")
 
 
+
+def refresh_snake():
+    """Publish versioned light/dark Snake SVGs and update the picture sources."""
+    readme = Path("README.md")
+    original = readme.read_text(encoding="utf-8")
+    content = original
+    for stem in ("snake-dark", "snake"):
+        source = IMG / f"{stem}.svg"
+        if not source.exists():
+            continue
+        data = source.read_bytes()
+        digest = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()[:12]
+        version = IMG / f"{stem}-{digest}.svg"
+        pattern = rf'((?:srcset|src)=")(?:https://raw\.githubusercontent\.com/obregonia1/obregonia1/master/img/|img/){stem}(?:-[0-9a-f]{{12}})?\.svg(")'
+        content, count = re.subn(pattern, lambda m: m.group(1) + version.as_posix() + m.group(2), content)
+        if count == 0:
+            continue
+        version.write_bytes(data)
+        for path in IMG.glob(f"{stem}-*.svg"):
+            if path != version and re.fullmatch(rf"{stem}-[0-9a-f]{{12}}\.svg", path.name):
+                path.unlink()
+    if 'github.com/Platane/snk' not in content and 'img/snake-dark-' in content:
+        content = content.replace("Language data measures bytes, not skill level.", 'Snake animation: <a href="https://github.com/Platane/snk">Platane/snk</a>. Language data measures bytes, not skill level.')
+    if content != original:
+        readme.write_text(content, encoding="utf-8")
+
+
 if __name__ == "__main__":
     calendar = get_calendar()
     counts, colors = get_languages()
@@ -230,3 +257,4 @@ if __name__ == "__main__":
     streak_card(calendar)
     languages(counts, colors)
     refresh_readme()
+    refresh_snake()
