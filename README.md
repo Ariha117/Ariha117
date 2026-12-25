@@ -34,7 +34,7 @@
 
 ## links
 
-[![AtCoder](https://img.shields.io/badge/AtCoder-Ariha117-248858?style=for-the-badge&labelColor=101b15)](https://atcoder.jp/users/Ariha117)
+[![AtCoder](https://img.shields.io/badge/AtCoder-Ariha117-248858?style=for-the-badge&labelColor=804000)](https://atcoder.jp/users/Ariha117)
 
 ---
 
