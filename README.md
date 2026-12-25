@@ -23,7 +23,6 @@
 ## Languages
 
 ![Language usage by bytes](img/languages.svg)
-![Languages by bytes in public owned non-fork repositories](assets/languages-cc934559aa38.svg)
 
 ## toolbox
 
@@ -39,4 +38,4 @@
 
 ---
 
-<sub>Activity and language cards are generated from the <a href="https://docs.github.com/en/graphql">GitHub GraphQL API</a> by <a href="https://github.com/Ariha117/Ariha117/actions">GitHub Actions</a>. Language data measures bytes, not skill level. Streaks cover the trailing contribution-calendar year.</sub>
+<sub>Streak and language cards are generated from the <a href="https://docs.github.com/en/graphql">GitHub GraphQL API</a> by <a href="https://github.com/Ariha117/Ariha117/actions">GitHub Actions</a>. Language data measures bytes, not skill level. Streaks cover the trailing contribution-calendar year.</sub>
