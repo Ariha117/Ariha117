@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 142" role="img">
+<title>Language distribution by bytes</title>
+<rect x="1" y="1" width="898" height="140" rx="14" fill="#0b1110" stroke="#2a4736"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">
+<text x="23" y="30" fill="#80e0a7" font-size="18" font-weight="bold">$ analyze --languages</text>
+<text x="23" y="52" fill="#91a69a" font-size="12" font-weight="normal">Public owned repositories / non-forks / bytes</text>
+<text x="23" y="94" fill="#91a69a" font-size="14" font-weight="normal">No language data in selected public repositories yet.</text>
+</g></svg>

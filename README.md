@@ -10,7 +10,7 @@
 
 ## Streak
 
-![GitHub contributions and streaks](img/streak.svg)
+![GitHub contributions and streaks](img/streak-0d5031d4fca9.svg)
 
 ## git activity
 
@@ -22,7 +22,7 @@
 
 ## Languages
 
-![Language usage by bytes](img/languages.svg)
+![Language usage by bytes](img/languages-cc934559aa38.svg)
 
 ## toolbox
 
