@@ -1,16 +1,46 @@
-## Hi there 👋
+<h1 align="center">Ariha / Ariha117</h1>
 
-<!--
-**Ariha117/Ariha117** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+`competitive programming` · `linux & infrastructure` · `security learning`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+## `$ whoami`
+
+```text
+ariha@localhost:~$ whoami
+Ariha
+
+ariha@localhost:~$ cat interests.txt
+  - Competitive programming
+  - Linux & self-hosting
+  - Cybersecurity
+  - Software development
+
+ariha@localhost:~$ _
+```
+
+## `$ git activity`
+
+[![GitHub activity and contribution calendar](assets/activity.svg)](https://github.com/Ariha117)
+
+## `$ analyze --languages`
+
+![Languages by bytes in public owned non-fork repositories](assets/languages.svg)
+
+## `$ ls ~/toolbox`
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=c,cpp,python,linux,ubuntu,git,github,vscode,bash&perline=9&theme=dark" alt="C, C++, Python, Linux, Ubuntu, Git, GitHub, VS Code, Bash">
+  </a>
+</p>
+
+## `$ compete --atcoder`
+
+[![AtCoder](https://img.shields.io/badge/AtCoder-Ariha117-248858?style=for-the-badge&labelColor=101b15)](https://atcoder.jp/users/Ariha117)
+
+---
+
+<sub>Activity and language cards are generated from the <a href="https://docs.github.com/en/graphql">GitHub GraphQL API</a> by <a href="https://github.com/Ariha117/Ariha117/actions">GitHub Actions</a>. Language data measures bytes, not skill level. Streaks cover the trailing contribution-calendar year.</sub>
