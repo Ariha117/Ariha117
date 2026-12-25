@@ -121,8 +121,8 @@ def activity(calendar):
     parts += [text(23, 30, "$ git activity --last-year", 18, ACCENT, "bold"),
               text(23, 51, "GitHub calendar / trailing year", 12, MUTED)]
     for i, (label, value) in enumerate([("CONTRIBUTIONS", calendar["totalContributions"]),
-                                       ("CURRENT STREAK", f"{current} days"),
-                                       ("LONGEST STREAK", f"{longest} days")]):
+                                       ("CURRENT STREAK", f"{current} {'day' if current == 1 else 'days'}"),
+                                       ("LONGEST STREAK", f"{longest} {'day' if longest == 1 else 'days'}")]):
         x = 23 + i * 285
         parts += [rect(x, 65, 274, 60, "#14221b", 6),
                   text(x+12, 84, label, 11, MUTED),
@@ -141,9 +141,12 @@ def activity(calendar):
                     parts.append(polygon([b,c,(c[0],c[1]+height),(b[0],b[1]+height)], "#12462d"))
                     parts.append(polygon([e,c,(c[0],c[1]+height),(e[0],e[1]+height)], "#256a43"))
                 parts.append(f'<g><title>{d["date"]}: {count} contributions</title>{polygon([a,b,c,e], LEVELS[level])}</g>')
-    for col in range(0, len(weeks), 5):
-        date = dt.date.fromisoformat(weeks[col]["firstDay"])
-        parts.append(text(28 + col*15, 294, date.strftime("%b"), 10, MUTED))
+    last_month = None
+    for col, week in enumerate(weeks):
+        date = dt.date.fromisoformat(week["firstDay"])
+        if date.month != last_month:
+            parts.append(text(28 + col*15, 294, date.strftime("%b"), 10, MUTED))
+            last_month = date.month
     parts.append(text(23, 317, "LESS", 10, MUTED))
     for n, color in enumerate(LEVELS):
         parts.append(rect(59+n*13, 308, 10, 10, color, 2))
@@ -161,7 +164,7 @@ def languages(counts, colors):
     parts += [text(23, 30, "$ analyze --languages", 18, ACCENT, "bold"),
               text(23, 52, "Public owned repositories / non-forks / bytes", 12, MUTED)]
     if not total:
-        parts.append(text(23, 94, "No language data available.", 14, MUTED))
+        parts.append(text(23, 94, "No language data in selected public repositories yet.", 14, MUTED))
     else:
         x = 23
         for i,(name,n) in enumerate(rows):
