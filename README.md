@@ -1,3 +1,5 @@
+<h1 align="center">👋こんにちは, Hello</h1>
+
 <div align="center">
 
 `competitive programming` · `linux & infrastructure` · `security learning`
@@ -10,8 +12,13 @@
 
 [![GitHub activity and contribution calendar](assets/activity-d5d9efa8c156.svg)](https://github.com/Ariha117)
 
-## analyze
+## Streak
 
+![GitHub contributions and streaks](img/streak.svg)
+
+## Languages
+
+![Language usage by bytes](img/languages.svg)
 ![Languages by bytes in public owned non-fork repositories](assets/languages-cc934559aa38.svg)
 
 ## toolbox
