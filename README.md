@@ -23,7 +23,7 @@ ariha@localhost:~$ _
 
 ## `$ git activity`
 
-[![GitHub activity and contribution calendar](assets/activity-05bd62f90326.svg)](https://github.com/Ariha117)
+[![GitHub activity and contribution calendar](assets/activity-d5d9efa8c156.svg)](https://github.com/Ariha117)
 
 ## `$ analyze --languages`
 
