@@ -1,6 +1,7 @@
 """Render profile cards from GitHub's public GraphQL data."""
 import datetime as dt
 import html
+import hashlib
 import json
 import math
 import os
@@ -180,8 +181,32 @@ def languages(counts, colors):
     save("languages.svg", parts)
 
 
+
+def refresh_readme():
+    """Use content-addressed image paths so a cached SVG cannot hide an update."""
+    readme = Path("README.md")
+    content = readme.read_text(encoding="utf-8")
+    versions = {}
+    for stem in ("activity", "languages"):
+        data = (OUT / f"{stem}.svg").read_bytes()
+        digest = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()[:12]
+        version = OUT / f"{stem}-{digest}.svg"
+        pattern = rf"(?<=\()assets/{stem}(?:-[0-9a-f]{{12}})?\.svg(?=\))"
+        content, count = re.subn(pattern, version.as_posix(), content)
+        if count != 1:
+            raise RuntimeError(f"Expected one README image reference for {stem}, found {count}")
+        versions[stem] = (version, data)
+    for stem, (version, data) in versions.items():
+        version.write_bytes(data)
+        for path in OUT.glob(f"{stem}-*.svg"):
+            if path != version and re.fullmatch(rf"{stem}-[0-9a-f]{{12}}\.svg", path.name):
+                path.unlink()
+    readme.write_text(content, encoding="utf-8")
+
+
 if __name__ == "__main__":
     calendar = get_calendar()
     counts, colors = get_languages()
     activity(calendar)
     languages(counts, colors)
+    refresh_readme()
