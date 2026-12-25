@@ -1,0 +1,415 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 334" role="img">
+<title>GitHub contribution activity and 3D calendar</title>
+<rect x="1" y="1" width="898" height="332" rx="14" fill="#0b1110" stroke="#2a4736"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">
+<text x="23" y="30" fill="#80e0a7" font-size="18" font-weight="bold">$ git activity --last-year</text>
+<text x="23" y="51" fill="#91a69a" font-size="12" font-weight="normal">GitHub calendar / trailing year</text>
+<rect x="23" y="65" width="274" height="60" rx="6" fill="#14221b"/>
+<text x="35" y="84" fill="#91a69a" font-size="11" font-weight="normal">CONTRIBUTIONS</text>
+<text x="35" y="111" fill="#80e0a7" font-size="22" font-weight="bold">13</text>
+<rect x="308" y="65" width="274" height="60" rx="6" fill="#14221b"/>
+<text x="320" y="84" fill="#91a69a" font-size="11" font-weight="normal">CURRENT STREAK</text>
+<text x="320" y="111" fill="#80e0a7" font-size="22" font-weight="bold">1 day</text>
+<rect x="593" y="65" width="274" height="60" rx="6" fill="#14221b"/>
+<text x="605" y="84" fill="#91a69a" font-size="11" font-weight="normal">LONGEST STREAK</text>
+<text x="605" y="111" fill="#80e0a7" font-size="22" font-weight="bold">2 days</text>
+<g><title>2025-12-21: 0 contributions</title><polygon points="28,189 40,193 34,199 22,195" fill="#20312a"/></g>
+<g><title>2025-12-28: 0 contributions</title><polygon points="43,189 55,193 49,199 37,195" fill="#20312a"/></g>
+<g><title>2026-01-04: 0 contributions</title><polygon points="58,189 70,193 64,199 52,195" fill="#20312a"/></g>
+<g><title>2026-01-11: 0 contributions</title><polygon points="73,189 85,193 79,199 67,195" fill="#20312a"/></g>
+<g><title>2026-01-18: 0 contributions</title><polygon points="88,189 100,193 94,199 82,195" fill="#20312a"/></g>
+<g><title>2026-01-25: 0 contributions</title><polygon points="103,189 115,193 109,199 97,195" fill="#20312a"/></g>
+<g><title>2026-02-01: 0 contributions</title><polygon points="118,189 130,193 124,199 112,195" fill="#20312a"/></g>
+<g><title>2026-02-08: 0 contributions</title><polygon points="133,189 145,193 139,199 127,195" fill="#20312a"/></g>
+<g><title>2026-02-15: 0 contributions</title><polygon points="148,189 160,193 154,199 142,195" fill="#20312a"/></g>
+<g><title>2026-02-22: 0 contributions</title><polygon points="163,189 175,193 169,199 157,195" fill="#20312a"/></g>
+<g><title>2026-03-01: 0 contributions</title><polygon points="178,189 190,193 184,199 172,195" fill="#20312a"/></g>
+<g><title>2026-03-08: 0 contributions</title><polygon points="193,189 205,193 199,199 187,195" fill="#20312a"/></g>
+<g><title>2026-03-15: 0 contributions</title><polygon points="208,189 220,193 214,199 202,195" fill="#20312a"/></g>
+<g><title>2026-03-22: 0 contributions</title><polygon points="223,189 235,193 229,199 217,195" fill="#20312a"/></g>
+<g><title>2026-03-29: 0 contributions</title><polygon points="238,189 250,193 244,199 232,195" fill="#20312a"/></g>
+<g><title>2026-04-05: 0 contributions</title><polygon points="253,189 265,193 259,199 247,195" fill="#20312a"/></g>
+<g><title>2026-04-12: 0 contributions</title><polygon points="268,189 280,193 274,199 262,195" fill="#20312a"/></g>
+<g><title>2026-04-19: 0 contributions</title><polygon points="283,189 295,193 289,199 277,195" fill="#20312a"/></g>
+<g><title>2026-04-26: 0 contributions</title><polygon points="298,189 310,193 304,199 292,195" fill="#20312a"/></g>
+<g><title>2026-05-03: 0 contributions</title><polygon points="313,189 325,193 319,199 307,195" fill="#20312a"/></g>
+<g><title>2026-05-10: 0 contributions</title><polygon points="328,189 340,193 334,199 322,195" fill="#20312a"/></g>
+<g><title>2026-05-17: 0 contributions</title><polygon points="343,189 355,193 349,199 337,195" fill="#20312a"/></g>
+<g><title>2026-05-24: 0 contributions</title><polygon points="358,189 370,193 364,199 352,195" fill="#20312a"/></g>
+<g><title>2026-05-31: 0 contributions</title><polygon points="373,189 385,193 379,199 367,195" fill="#20312a"/></g>
+<g><title>2026-06-07: 0 contributions</title><polygon points="388,189 400,193 394,199 382,195" fill="#20312a"/></g>
+<g><title>2026-06-14: 0 contributions</title><polygon points="403,189 415,193 409,199 397,195" fill="#20312a"/></g>
+<g><title>2026-06-21: 0 contributions</title><polygon points="418,189 430,193 424,199 412,195" fill="#20312a"/></g>
+<g><title>2026-06-28: 0 contributions</title><polygon points="433,189 445,193 439,199 427,195" fill="#20312a"/></g>
+<g><title>2026-07-05: 0 contributions</title><polygon points="448,189 460,193 454,199 442,195" fill="#20312a"/></g>
+<g><title>2026-07-12: 0 contributions</title><polygon points="463,189 475,193 469,199 457,195" fill="#20312a"/></g>
+<g><title>2026-07-19: 0 contributions</title><polygon points="478,189 490,193 484,199 472,195" fill="#20312a"/></g>
+<g><title>2026-07-26: 0 contributions</title><polygon points="493,189 505,193 499,199 487,195" fill="#20312a"/></g>
+<g><title>2026-08-02: 0 contributions</title><polygon points="508,189 520,193 514,199 502,195" fill="#20312a"/></g>
+<g><title>2026-08-09: 0 contributions</title><polygon points="523,189 535,193 529,199 517,195" fill="#20312a"/></g>
+<g><title>2026-08-16: 0 contributions</title><polygon points="538,189 550,193 544,199 532,195" fill="#20312a"/></g>
+<g><title>2026-08-23: 0 contributions</title><polygon points="553,189 565,193 559,199 547,195" fill="#20312a"/></g>
+<g><title>2026-08-30: 0 contributions</title><polygon points="568,189 580,193 574,199 562,195" fill="#20312a"/></g>
+<g><title>2026-09-06: 0 contributions</title><polygon points="583,189 595,193 589,199 577,195" fill="#20312a"/></g>
+<g><title>2026-09-13: 0 contributions</title><polygon points="598,189 610,193 604,199 592,195" fill="#20312a"/></g>
+<g><title>2026-09-20: 0 contributions</title><polygon points="613,189 625,193 619,199 607,195" fill="#20312a"/></g>
+<g><title>2026-09-27: 0 contributions</title><polygon points="628,189 640,193 634,199 622,195" fill="#20312a"/></g>
+<g><title>2026-10-04: 0 contributions</title><polygon points="643,189 655,193 649,199 637,195" fill="#20312a"/></g>
+<g><title>2026-10-11: 0 contributions</title><polygon points="658,189 670,193 664,199 652,195" fill="#20312a"/></g>
+<g><title>2026-10-18: 0 contributions</title><polygon points="673,189 685,193 679,199 667,195" fill="#20312a"/></g>
+<g><title>2026-10-25: 0 contributions</title><polygon points="688,189 700,193 694,199 682,195" fill="#20312a"/></g>
+<g><title>2026-11-01: 0 contributions</title><polygon points="703,189 715,193 709,199 697,195" fill="#20312a"/></g>
+<g><title>2026-11-08: 0 contributions</title><polygon points="718,189 730,193 724,199 712,195" fill="#20312a"/></g>
+<polygon points="745,177 739,183 739,199 745,193" fill="#12462d"/>
+<polygon points="727,179 739,183 739,199 727,195" fill="#256a43"/>
+<g><title>2026-11-15: 1 contributions</title><polygon points="733,173 745,177 739,183 727,179" fill="#248858"/></g>
+<g><title>2026-11-22: 0 contributions</title><polygon points="748,189 760,193 754,199 742,195" fill="#20312a"/></g>
+<g><title>2026-11-29: 0 contributions</title><polygon points="763,189 775,193 769,199 757,195" fill="#20312a"/></g>
+<g><title>2026-12-06: 0 contributions</title><polygon points="778,189 790,193 784,199 772,195" fill="#20312a"/></g>
+<g><title>2026-12-13: 0 contributions</title><polygon points="793,189 805,193 799,199 787,195" fill="#20312a"/></g>
+<g><title>2026-12-20: 0 contributions</title><polygon points="808,189 820,193 814,199 802,195" fill="#20312a"/></g>
+<g><title>2025-12-22: 0 contributions</title><polygon points="32,202 44,206 38,212 26,208" fill="#20312a"/></g>
+<g><title>2025-12-29: 0 contributions</title><polygon points="47,202 59,206 53,212 41,208" fill="#20312a"/></g>
+<g><title>2026-01-05: 0 contributions</title><polygon points="62,202 74,206 68,212 56,208" fill="#20312a"/></g>
+<g><title>2026-01-12: 0 contributions</title><polygon points="77,202 89,206 83,212 71,208" fill="#20312a"/></g>
+<g><title>2026-01-19: 0 contributions</title><polygon points="92,202 104,206 98,212 86,208" fill="#20312a"/></g>
+<g><title>2026-01-26: 0 contributions</title><polygon points="107,202 119,206 113,212 101,208" fill="#20312a"/></g>
+<g><title>2026-02-02: 0 contributions</title><polygon points="122,202 134,206 128,212 116,208" fill="#20312a"/></g>
+<g><title>2026-02-09: 0 contributions</title><polygon points="137,202 149,206 143,212 131,208" fill="#20312a"/></g>
+<g><title>2026-02-16: 0 contributions</title><polygon points="152,202 164,206 158,212 146,208" fill="#20312a"/></g>
+<g><title>2026-02-23: 0 contributions</title><polygon points="167,202 179,206 173,212 161,208" fill="#20312a"/></g>
+<g><title>2026-03-02: 0 contributions</title><polygon points="182,202 194,206 188,212 176,208" fill="#20312a"/></g>
+<g><title>2026-03-09: 0 contributions</title><polygon points="197,202 209,206 203,212 191,208" fill="#20312a"/></g>
+<g><title>2026-03-16: 0 contributions</title><polygon points="212,202 224,206 218,212 206,208" fill="#20312a"/></g>
+<g><title>2026-03-23: 0 contributions</title><polygon points="227,202 239,206 233,212 221,208" fill="#20312a"/></g>
+<g><title>2026-03-30: 0 contributions</title><polygon points="242,202 254,206 248,212 236,208" fill="#20312a"/></g>
+<g><title>2026-04-06: 0 contributions</title><polygon points="257,202 269,206 263,212 251,208" fill="#20312a"/></g>
+<g><title>2026-04-13: 0 contributions</title><polygon points="272,202 284,206 278,212 266,208" fill="#20312a"/></g>
+<g><title>2026-04-20: 0 contributions</title><polygon points="287,202 299,206 293,212 281,208" fill="#20312a"/></g>
+<g><title>2026-04-27: 0 contributions</title><polygon points="302,202 314,206 308,212 296,208" fill="#20312a"/></g>
+<g><title>2026-05-04: 0 contributions</title><polygon points="317,202 329,206 323,212 311,208" fill="#20312a"/></g>
+<g><title>2026-05-11: 0 contributions</title><polygon points="332,202 344,206 338,212 326,208" fill="#20312a"/></g>
+<g><title>2026-05-18: 0 contributions</title><polygon points="347,202 359,206 353,212 341,208" fill="#20312a"/></g>
+<g><title>2026-05-25: 0 contributions</title><polygon points="362,202 374,206 368,212 356,208" fill="#20312a"/></g>
+<g><title>2026-06-01: 0 contributions</title><polygon points="377,202 389,206 383,212 371,208" fill="#20312a"/></g>
+<g><title>2026-06-08: 0 contributions</title><polygon points="392,202 404,206 398,212 386,208" fill="#20312a"/></g>
+<g><title>2026-06-15: 0 contributions</title><polygon points="407,202 419,206 413,212 401,208" fill="#20312a"/></g>
+<g><title>2026-06-22: 0 contributions</title><polygon points="422,202 434,206 428,212 416,208" fill="#20312a"/></g>
+<g><title>2026-06-29: 0 contributions</title><polygon points="437,202 449,206 443,212 431,208" fill="#20312a"/></g>
+<g><title>2026-07-06: 0 contributions</title><polygon points="452,202 464,206 458,212 446,208" fill="#20312a"/></g>
+<g><title>2026-07-13: 0 contributions</title><polygon points="467,202 479,206 473,212 461,208" fill="#20312a"/></g>
+<g><title>2026-07-20: 0 contributions</title><polygon points="482,202 494,206 488,212 476,208" fill="#20312a"/></g>
+<g><title>2026-07-27: 0 contributions</title><polygon points="497,202 509,206 503,212 491,208" fill="#20312a"/></g>
+<g><title>2026-08-03: 0 contributions</title><polygon points="512,202 524,206 518,212 506,208" fill="#20312a"/></g>
+<g><title>2026-08-10: 0 contributions</title><polygon points="527,202 539,206 533,212 521,208" fill="#20312a"/></g>
+<g><title>2026-08-17: 0 contributions</title><polygon points="542,202 554,206 548,212 536,208" fill="#20312a"/></g>
+<g><title>2026-08-24: 0 contributions</title><polygon points="557,202 569,206 563,212 551,208" fill="#20312a"/></g>
+<g><title>2026-08-31: 0 contributions</title><polygon points="572,202 584,206 578,212 566,208" fill="#20312a"/></g>
+<g><title>2026-09-07: 0 contributions</title><polygon points="587,202 599,206 593,212 581,208" fill="#20312a"/></g>
+<g><title>2026-09-14: 0 contributions</title><polygon points="602,202 614,206 608,212 596,208" fill="#20312a"/></g>
+<g><title>2026-09-21: 0 contributions</title><polygon points="617,202 629,206 623,212 611,208" fill="#20312a"/></g>
+<g><title>2026-09-28: 0 contributions</title><polygon points="632,202 644,206 638,212 626,208" fill="#20312a"/></g>
+<g><title>2026-10-05: 0 contributions</title><polygon points="647,202 659,206 653,212 641,208" fill="#20312a"/></g>
+<g><title>2026-10-12: 0 contributions</title><polygon points="662,202 674,206 668,212 656,208" fill="#20312a"/></g>
+<g><title>2026-10-19: 0 contributions</title><polygon points="677,202 689,206 683,212 671,208" fill="#20312a"/></g>
+<g><title>2026-10-26: 0 contributions</title><polygon points="692,202 704,206 698,212 686,208" fill="#20312a"/></g>
+<g><title>2026-11-02: 0 contributions</title><polygon points="707,202 719,206 713,212 701,208" fill="#20312a"/></g>
+<g><title>2026-11-09: 0 contributions</title><polygon points="722,202 734,206 728,212 716,208" fill="#20312a"/></g>
+<g><title>2026-11-16: 0 contributions</title><polygon points="737,202 749,206 743,212 731,208" fill="#20312a"/></g>
+<g><title>2026-11-23: 0 contributions</title><polygon points="752,202 764,206 758,212 746,208" fill="#20312a"/></g>
+<g><title>2026-11-30: 0 contributions</title><polygon points="767,202 779,206 773,212 761,208" fill="#20312a"/></g>
+<g><title>2026-12-07: 0 contributions</title><polygon points="782,202 794,206 788,212 776,208" fill="#20312a"/></g>
+<g><title>2026-12-14: 0 contributions</title><polygon points="797,202 809,206 803,212 791,208" fill="#20312a"/></g>
+<g><title>2026-12-21: 0 contributions</title><polygon points="812,202 824,206 818,212 806,208" fill="#20312a"/></g>
+<g><title>2025-12-23: 0 contributions</title><polygon points="36,215 48,219 42,225 30,221" fill="#20312a"/></g>
+<g><title>2025-12-30: 0 contributions</title><polygon points="51,215 63,219 57,225 45,221" fill="#20312a"/></g>
+<g><title>2026-01-06: 0 contributions</title><polygon points="66,215 78,219 72,225 60,221" fill="#20312a"/></g>
+<g><title>2026-01-13: 0 contributions</title><polygon points="81,215 93,219 87,225 75,221" fill="#20312a"/></g>
+<g><title>2026-01-20: 0 contributions</title><polygon points="96,215 108,219 102,225 90,221" fill="#20312a"/></g>
+<g><title>2026-01-27: 0 contributions</title><polygon points="111,215 123,219 117,225 105,221" fill="#20312a"/></g>
+<g><title>2026-02-03: 0 contributions</title><polygon points="126,215 138,219 132,225 120,221" fill="#20312a"/></g>
+<g><title>2026-02-10: 0 contributions</title><polygon points="141,215 153,219 147,225 135,221" fill="#20312a"/></g>
+<g><title>2026-02-17: 0 contributions</title><polygon points="156,215 168,219 162,225 150,221" fill="#20312a"/></g>
+<g><title>2026-02-24: 0 contributions</title><polygon points="171,215 183,219 177,225 165,221" fill="#20312a"/></g>
+<g><title>2026-03-03: 0 contributions</title><polygon points="186,215 198,219 192,225 180,221" fill="#20312a"/></g>
+<g><title>2026-03-10: 0 contributions</title><polygon points="201,215 213,219 207,225 195,221" fill="#20312a"/></g>
+<g><title>2026-03-17: 0 contributions</title><polygon points="216,215 228,219 222,225 210,221" fill="#20312a"/></g>
+<g><title>2026-03-24: 0 contributions</title><polygon points="231,215 243,219 237,225 225,221" fill="#20312a"/></g>
+<g><title>2026-03-31: 0 contributions</title><polygon points="246,215 258,219 252,225 240,221" fill="#20312a"/></g>
+<g><title>2026-04-07: 0 contributions</title><polygon points="261,215 273,219 267,225 255,221" fill="#20312a"/></g>
+<g><title>2026-04-14: 0 contributions</title><polygon points="276,215 288,219 282,225 270,221" fill="#20312a"/></g>
+<g><title>2026-04-21: 0 contributions</title><polygon points="291,215 303,219 297,225 285,221" fill="#20312a"/></g>
+<g><title>2026-04-28: 0 contributions</title><polygon points="306,215 318,219 312,225 300,221" fill="#20312a"/></g>
+<g><title>2026-05-05: 0 contributions</title><polygon points="321,215 333,219 327,225 315,221" fill="#20312a"/></g>
+<g><title>2026-05-12: 0 contributions</title><polygon points="336,215 348,219 342,225 330,221" fill="#20312a"/></g>
+<g><title>2026-05-19: 0 contributions</title><polygon points="351,215 363,219 357,225 345,221" fill="#20312a"/></g>
+<g><title>2026-05-26: 0 contributions</title><polygon points="366,215 378,219 372,225 360,221" fill="#20312a"/></g>
+<g><title>2026-06-02: 0 contributions</title><polygon points="381,215 393,219 387,225 375,221" fill="#20312a"/></g>
+<g><title>2026-06-09: 0 contributions</title><polygon points="396,215 408,219 402,225 390,221" fill="#20312a"/></g>
+<g><title>2026-06-16: 0 contributions</title><polygon points="411,215 423,219 417,225 405,221" fill="#20312a"/></g>
+<g><title>2026-06-23: 0 contributions</title><polygon points="426,215 438,219 432,225 420,221" fill="#20312a"/></g>
+<g><title>2026-06-30: 0 contributions</title><polygon points="441,215 453,219 447,225 435,221" fill="#20312a"/></g>
+<g><title>2026-07-07: 0 contributions</title><polygon points="456,215 468,219 462,225 450,221" fill="#20312a"/></g>
+<g><title>2026-07-14: 0 contributions</title><polygon points="471,215 483,219 477,225 465,221" fill="#20312a"/></g>
+<g><title>2026-07-21: 0 contributions</title><polygon points="486,215 498,219 492,225 480,221" fill="#20312a"/></g>
+<g><title>2026-07-28: 0 contributions</title><polygon points="501,215 513,219 507,225 495,221" fill="#20312a"/></g>
+<g><title>2026-08-04: 0 contributions</title><polygon points="516,215 528,219 522,225 510,221" fill="#20312a"/></g>
+<g><title>2026-08-11: 0 contributions</title><polygon points="531,215 543,219 537,225 525,221" fill="#20312a"/></g>
+<g><title>2026-08-18: 0 contributions</title><polygon points="546,215 558,219 552,225 540,221" fill="#20312a"/></g>
+<g><title>2026-08-25: 0 contributions</title><polygon points="561,215 573,219 567,225 555,221" fill="#20312a"/></g>
+<g><title>2026-09-01: 0 contributions</title><polygon points="576,215 588,219 582,225 570,221" fill="#20312a"/></g>
+<g><title>2026-09-08: 0 contributions</title><polygon points="591,215 603,219 597,225 585,221" fill="#20312a"/></g>
+<g><title>2026-09-15: 0 contributions</title><polygon points="606,215 618,219 612,225 600,221" fill="#20312a"/></g>
+<g><title>2026-09-22: 0 contributions</title><polygon points="621,215 633,219 627,225 615,221" fill="#20312a"/></g>
+<g><title>2026-09-29: 0 contributions</title><polygon points="636,215 648,219 642,225 630,221" fill="#20312a"/></g>
+<g><title>2026-10-06: 0 contributions</title><polygon points="651,215 663,219 657,225 645,221" fill="#20312a"/></g>
+<g><title>2026-10-13: 0 contributions</title><polygon points="666,215 678,219 672,225 660,221" fill="#20312a"/></g>
+<g><title>2026-10-20: 0 contributions</title><polygon points="681,215 693,219 687,225 675,221" fill="#20312a"/></g>
+<g><title>2026-10-27: 0 contributions</title><polygon points="696,215 708,219 702,225 690,221" fill="#20312a"/></g>
+<g><title>2026-11-03: 0 contributions</title><polygon points="711,215 723,219 717,225 705,221" fill="#20312a"/></g>
+<g><title>2026-11-10: 0 contributions</title><polygon points="726,215 738,219 732,225 720,221" fill="#20312a"/></g>
+<g><title>2026-11-17: 0 contributions</title><polygon points="741,215 753,219 747,225 735,221" fill="#20312a"/></g>
+<g><title>2026-11-24: 0 contributions</title><polygon points="756,215 768,219 762,225 750,221" fill="#20312a"/></g>
+<g><title>2026-12-01: 0 contributions</title><polygon points="771,215 783,219 777,225 765,221" fill="#20312a"/></g>
+<g><title>2026-12-08: 0 contributions</title><polygon points="786,215 798,219 792,225 780,221" fill="#20312a"/></g>
+<g><title>2026-12-15: 0 contributions</title><polygon points="801,215 813,219 807,225 795,221" fill="#20312a"/></g>
+<g><title>2026-12-22: 0 contributions</title><polygon points="816,215 828,219 822,225 810,221" fill="#20312a"/></g>
+<g><title>2025-12-24: 0 contributions</title><polygon points="40,228 52,232 46,238 34,234" fill="#20312a"/></g>
+<g><title>2025-12-31: 0 contributions</title><polygon points="55,228 67,232 61,238 49,234" fill="#20312a"/></g>
+<g><title>2026-01-07: 0 contributions</title><polygon points="70,228 82,232 76,238 64,234" fill="#20312a"/></g>
+<g><title>2026-01-14: 0 contributions</title><polygon points="85,228 97,232 91,238 79,234" fill="#20312a"/></g>
+<g><title>2026-01-21: 0 contributions</title><polygon points="100,228 112,232 106,238 94,234" fill="#20312a"/></g>
+<g><title>2026-01-28: 0 contributions</title><polygon points="115,228 127,232 121,238 109,234" fill="#20312a"/></g>
+<g><title>2026-02-04: 0 contributions</title><polygon points="130,228 142,232 136,238 124,234" fill="#20312a"/></g>
+<g><title>2026-02-11: 0 contributions</title><polygon points="145,228 157,232 151,238 139,234" fill="#20312a"/></g>
+<g><title>2026-02-18: 0 contributions</title><polygon points="160,228 172,232 166,238 154,234" fill="#20312a"/></g>
+<g><title>2026-02-25: 0 contributions</title><polygon points="175,228 187,232 181,238 169,234" fill="#20312a"/></g>
+<g><title>2026-03-04: 0 contributions</title><polygon points="190,228 202,232 196,238 184,234" fill="#20312a"/></g>
+<g><title>2026-03-11: 0 contributions</title><polygon points="205,228 217,232 211,238 199,234" fill="#20312a"/></g>
+<g><title>2026-03-18: 0 contributions</title><polygon points="220,228 232,232 226,238 214,234" fill="#20312a"/></g>
+<g><title>2026-03-25: 0 contributions</title><polygon points="235,228 247,232 241,238 229,234" fill="#20312a"/></g>
+<g><title>2026-04-01: 0 contributions</title><polygon points="250,228 262,232 256,238 244,234" fill="#20312a"/></g>
+<g><title>2026-04-08: 0 contributions</title><polygon points="265,228 277,232 271,238 259,234" fill="#20312a"/></g>
+<g><title>2026-04-15: 0 contributions</title><polygon points="280,228 292,232 286,238 274,234" fill="#20312a"/></g>
+<g><title>2026-04-22: 0 contributions</title><polygon points="295,228 307,232 301,238 289,234" fill="#20312a"/></g>
+<g><title>2026-04-29: 0 contributions</title><polygon points="310,228 322,232 316,238 304,234" fill="#20312a"/></g>
+<g><title>2026-05-06: 0 contributions</title><polygon points="325,228 337,232 331,238 319,234" fill="#20312a"/></g>
+<g><title>2026-05-13: 0 contributions</title><polygon points="340,228 352,232 346,238 334,234" fill="#20312a"/></g>
+<g><title>2026-05-20: 0 contributions</title><polygon points="355,228 367,232 361,238 349,234" fill="#20312a"/></g>
+<g><title>2026-05-27: 0 contributions</title><polygon points="370,228 382,232 376,238 364,234" fill="#20312a"/></g>
+<g><title>2026-06-03: 0 contributions</title><polygon points="385,228 397,232 391,238 379,234" fill="#20312a"/></g>
+<g><title>2026-06-10: 0 contributions</title><polygon points="400,228 412,232 406,238 394,234" fill="#20312a"/></g>
+<g><title>2026-06-17: 0 contributions</title><polygon points="415,228 427,232 421,238 409,234" fill="#20312a"/></g>
+<g><title>2026-06-24: 0 contributions</title><polygon points="430,228 442,232 436,238 424,234" fill="#20312a"/></g>
+<g><title>2026-07-01: 0 contributions</title><polygon points="445,228 457,232 451,238 439,234" fill="#20312a"/></g>
+<g><title>2026-07-08: 0 contributions</title><polygon points="460,228 472,232 466,238 454,234" fill="#20312a"/></g>
+<g><title>2026-07-15: 0 contributions</title><polygon points="475,228 487,232 481,238 469,234" fill="#20312a"/></g>
+<g><title>2026-07-22: 0 contributions</title><polygon points="490,228 502,232 496,238 484,234" fill="#20312a"/></g>
+<g><title>2026-07-29: 0 contributions</title><polygon points="505,228 517,232 511,238 499,234" fill="#20312a"/></g>
+<g><title>2026-08-05: 0 contributions</title><polygon points="520,228 532,232 526,238 514,234" fill="#20312a"/></g>
+<g><title>2026-08-12: 0 contributions</title><polygon points="535,228 547,232 541,238 529,234" fill="#20312a"/></g>
+<g><title>2026-08-19: 0 contributions</title><polygon points="550,228 562,232 556,238 544,234" fill="#20312a"/></g>
+<g><title>2026-08-26: 0 contributions</title><polygon points="565,228 577,232 571,238 559,234" fill="#20312a"/></g>
+<g><title>2026-09-02: 0 contributions</title><polygon points="580,228 592,232 586,238 574,234" fill="#20312a"/></g>
+<g><title>2026-09-09: 0 contributions</title><polygon points="595,228 607,232 601,238 589,234" fill="#20312a"/></g>
+<g><title>2026-09-16: 0 contributions</title><polygon points="610,228 622,232 616,238 604,234" fill="#20312a"/></g>
+<g><title>2026-09-23: 0 contributions</title><polygon points="625,228 637,232 631,238 619,234" fill="#20312a"/></g>
+<g><title>2026-09-30: 0 contributions</title><polygon points="640,228 652,232 646,238 634,234" fill="#20312a"/></g>
+<polygon points="667,210 661,216 661,238 667,232" fill="#12462d"/>
+<polygon points="649,212 661,216 661,238 649,234" fill="#256a43"/>
+<g><title>2026-10-07: 2 contributions</title><polygon points="655,206 667,210 661,216 649,212" fill="#248858"/></g>
+<g><title>2026-10-14: 0 contributions</title><polygon points="670,228 682,232 676,238 664,234" fill="#20312a"/></g>
+<g><title>2026-10-21: 0 contributions</title><polygon points="685,228 697,232 691,238 679,234" fill="#20312a"/></g>
+<g><title>2026-10-28: 0 contributions</title><polygon points="700,228 712,232 706,238 694,234" fill="#20312a"/></g>
+<g><title>2026-11-04: 0 contributions</title><polygon points="715,228 727,232 721,238 709,234" fill="#20312a"/></g>
+<g><title>2026-11-11: 0 contributions</title><polygon points="730,228 742,232 736,238 724,234" fill="#20312a"/></g>
+<g><title>2026-11-18: 0 contributions</title><polygon points="745,228 757,232 751,238 739,234" fill="#20312a"/></g>
+<g><title>2026-11-25: 0 contributions</title><polygon points="760,228 772,232 766,238 754,234" fill="#20312a"/></g>
+<g><title>2026-12-02: 0 contributions</title><polygon points="775,228 787,232 781,238 769,234" fill="#20312a"/></g>
+<g><title>2026-12-09: 0 contributions</title><polygon points="790,228 802,232 796,238 784,234" fill="#20312a"/></g>
+<g><title>2026-12-16: 0 contributions</title><polygon points="805,228 817,232 811,238 799,234" fill="#20312a"/></g>
+<g><title>2026-12-23: 0 contributions</title><polygon points="820,228 832,232 826,238 814,234" fill="#20312a"/></g>
+<g><title>2025-12-25: 0 contributions</title><polygon points="44,241 56,245 50,251 38,247" fill="#20312a"/></g>
+<g><title>2026-01-01: 0 contributions</title><polygon points="59,241 71,245 65,251 53,247" fill="#20312a"/></g>
+<g><title>2026-01-08: 0 contributions</title><polygon points="74,241 86,245 80,251 68,247" fill="#20312a"/></g>
+<g><title>2026-01-15: 0 contributions</title><polygon points="89,241 101,245 95,251 83,247" fill="#20312a"/></g>
+<g><title>2026-01-22: 0 contributions</title><polygon points="104,241 116,245 110,251 98,247" fill="#20312a"/></g>
+<g><title>2026-01-29: 0 contributions</title><polygon points="119,241 131,245 125,251 113,247" fill="#20312a"/></g>
+<g><title>2026-02-05: 0 contributions</title><polygon points="134,241 146,245 140,251 128,247" fill="#20312a"/></g>
+<g><title>2026-02-12: 0 contributions</title><polygon points="149,241 161,245 155,251 143,247" fill="#20312a"/></g>
+<g><title>2026-02-19: 0 contributions</title><polygon points="164,241 176,245 170,251 158,247" fill="#20312a"/></g>
+<g><title>2026-02-26: 0 contributions</title><polygon points="179,241 191,245 185,251 173,247" fill="#20312a"/></g>
+<g><title>2026-03-05: 0 contributions</title><polygon points="194,241 206,245 200,251 188,247" fill="#20312a"/></g>
+<g><title>2026-03-12: 0 contributions</title><polygon points="209,241 221,245 215,251 203,247" fill="#20312a"/></g>
+<g><title>2026-03-19: 0 contributions</title><polygon points="224,241 236,245 230,251 218,247" fill="#20312a"/></g>
+<g><title>2026-03-26: 0 contributions</title><polygon points="239,241 251,245 245,251 233,247" fill="#20312a"/></g>
+<g><title>2026-04-02: 0 contributions</title><polygon points="254,241 266,245 260,251 248,247" fill="#20312a"/></g>
+<g><title>2026-04-09: 0 contributions</title><polygon points="269,241 281,245 275,251 263,247" fill="#20312a"/></g>
+<g><title>2026-04-16: 0 contributions</title><polygon points="284,241 296,245 290,251 278,247" fill="#20312a"/></g>
+<g><title>2026-04-23: 0 contributions</title><polygon points="299,241 311,245 305,251 293,247" fill="#20312a"/></g>
+<g><title>2026-04-30: 0 contributions</title><polygon points="314,241 326,245 320,251 308,247" fill="#20312a"/></g>
+<g><title>2026-05-07: 0 contributions</title><polygon points="329,241 341,245 335,251 323,247" fill="#20312a"/></g>
+<g><title>2026-05-14: 0 contributions</title><polygon points="344,241 356,245 350,251 338,247" fill="#20312a"/></g>
+<g><title>2026-05-21: 0 contributions</title><polygon points="359,241 371,245 365,251 353,247" fill="#20312a"/></g>
+<g><title>2026-05-28: 0 contributions</title><polygon points="374,241 386,245 380,251 368,247" fill="#20312a"/></g>
+<g><title>2026-06-04: 0 contributions</title><polygon points="389,241 401,245 395,251 383,247" fill="#20312a"/></g>
+<g><title>2026-06-11: 0 contributions</title><polygon points="404,241 416,245 410,251 398,247" fill="#20312a"/></g>
+<g><title>2026-06-18: 0 contributions</title><polygon points="419,241 431,245 425,251 413,247" fill="#20312a"/></g>
+<g><title>2026-06-25: 0 contributions</title><polygon points="434,241 446,245 440,251 428,247" fill="#20312a"/></g>
+<g><title>2026-07-02: 0 contributions</title><polygon points="449,241 461,245 455,251 443,247" fill="#20312a"/></g>
+<g><title>2026-07-09: 0 contributions</title><polygon points="464,241 476,245 470,251 458,247" fill="#20312a"/></g>
+<g><title>2026-07-16: 0 contributions</title><polygon points="479,241 491,245 485,251 473,247" fill="#20312a"/></g>
+<g><title>2026-07-23: 0 contributions</title><polygon points="494,241 506,245 500,251 488,247" fill="#20312a"/></g>
+<g><title>2026-07-30: 0 contributions</title><polygon points="509,241 521,245 515,251 503,247" fill="#20312a"/></g>
+<g><title>2026-08-06: 0 contributions</title><polygon points="524,241 536,245 530,251 518,247" fill="#20312a"/></g>
+<g><title>2026-08-13: 0 contributions</title><polygon points="539,241 551,245 545,251 533,247" fill="#20312a"/></g>
+<g><title>2026-08-20: 0 contributions</title><polygon points="554,241 566,245 560,251 548,247" fill="#20312a"/></g>
+<g><title>2026-08-27: 0 contributions</title><polygon points="569,241 581,245 575,251 563,247" fill="#20312a"/></g>
+<g><title>2026-09-03: 0 contributions</title><polygon points="584,241 596,245 590,251 578,247" fill="#20312a"/></g>
+<g><title>2026-09-10: 0 contributions</title><polygon points="599,241 611,245 605,251 593,247" fill="#20312a"/></g>
+<g><title>2026-09-17: 0 contributions</title><polygon points="614,241 626,245 620,251 608,247" fill="#20312a"/></g>
+<g><title>2026-09-24: 0 contributions</title><polygon points="629,241 641,245 635,251 623,247" fill="#20312a"/></g>
+<g><title>2026-10-01: 0 contributions</title><polygon points="644,241 656,245 650,251 638,247" fill="#20312a"/></g>
+<polygon points="671,223 665,229 665,251 671,245" fill="#12462d"/>
+<polygon points="653,225 665,229 665,251 653,247" fill="#256a43"/>
+<g><title>2026-10-08: 2 contributions</title><polygon points="659,219 671,223 665,229 653,225" fill="#248858"/></g>
+<g><title>2026-10-15: 0 contributions</title><polygon points="674,241 686,245 680,251 668,247" fill="#20312a"/></g>
+<g><title>2026-10-22: 0 contributions</title><polygon points="689,241 701,245 695,251 683,247" fill="#20312a"/></g>
+<g><title>2026-10-29: 0 contributions</title><polygon points="704,241 716,245 710,251 698,247" fill="#20312a"/></g>
+<g><title>2026-11-05: 0 contributions</title><polygon points="719,241 731,245 725,251 713,247" fill="#20312a"/></g>
+<g><title>2026-11-12: 0 contributions</title><polygon points="734,241 746,245 740,251 728,247" fill="#20312a"/></g>
+<g><title>2026-11-19: 0 contributions</title><polygon points="749,241 761,245 755,251 743,247" fill="#20312a"/></g>
+<g><title>2026-11-26: 0 contributions</title><polygon points="764,241 776,245 770,251 758,247" fill="#20312a"/></g>
+<g><title>2026-12-03: 0 contributions</title><polygon points="779,241 791,245 785,251 773,247" fill="#20312a"/></g>
+<g><title>2026-12-10: 0 contributions</title><polygon points="794,241 806,245 800,251 788,247" fill="#20312a"/></g>
+<g><title>2026-12-17: 0 contributions</title><polygon points="809,241 821,245 815,251 803,247" fill="#20312a"/></g>
+<g><title>2026-12-24: 0 contributions</title><polygon points="824,241 836,245 830,251 818,247" fill="#20312a"/></g>
+<g><title>2025-12-26: 0 contributions</title><polygon points="48,254 60,258 54,264 42,260" fill="#20312a"/></g>
+<g><title>2026-01-02: 0 contributions</title><polygon points="63,254 75,258 69,264 57,260" fill="#20312a"/></g>
+<g><title>2026-01-09: 0 contributions</title><polygon points="78,254 90,258 84,264 72,260" fill="#20312a"/></g>
+<g><title>2026-01-16: 0 contributions</title><polygon points="93,254 105,258 99,264 87,260" fill="#20312a"/></g>
+<g><title>2026-01-23: 0 contributions</title><polygon points="108,254 120,258 114,264 102,260" fill="#20312a"/></g>
+<g><title>2026-01-30: 0 contributions</title><polygon points="123,254 135,258 129,264 117,260" fill="#20312a"/></g>
+<g><title>2026-02-06: 0 contributions</title><polygon points="138,254 150,258 144,264 132,260" fill="#20312a"/></g>
+<g><title>2026-02-13: 0 contributions</title><polygon points="153,254 165,258 159,264 147,260" fill="#20312a"/></g>
+<g><title>2026-02-20: 0 contributions</title><polygon points="168,254 180,258 174,264 162,260" fill="#20312a"/></g>
+<g><title>2026-02-27: 0 contributions</title><polygon points="183,254 195,258 189,264 177,260" fill="#20312a"/></g>
+<g><title>2026-03-06: 0 contributions</title><polygon points="198,254 210,258 204,264 192,260" fill="#20312a"/></g>
+<g><title>2026-03-13: 0 contributions</title><polygon points="213,254 225,258 219,264 207,260" fill="#20312a"/></g>
+<g><title>2026-03-20: 0 contributions</title><polygon points="228,254 240,258 234,264 222,260" fill="#20312a"/></g>
+<g><title>2026-03-27: 0 contributions</title><polygon points="243,254 255,258 249,264 237,260" fill="#20312a"/></g>
+<g><title>2026-04-03: 0 contributions</title><polygon points="258,254 270,258 264,264 252,260" fill="#20312a"/></g>
+<g><title>2026-04-10: 0 contributions</title><polygon points="273,254 285,258 279,264 267,260" fill="#20312a"/></g>
+<g><title>2026-04-17: 0 contributions</title><polygon points="288,254 300,258 294,264 282,260" fill="#20312a"/></g>
+<g><title>2026-04-24: 0 contributions</title><polygon points="303,254 315,258 309,264 297,260" fill="#20312a"/></g>
+<g><title>2026-05-01: 0 contributions</title><polygon points="318,254 330,258 324,264 312,260" fill="#20312a"/></g>
+<g><title>2026-05-08: 0 contributions</title><polygon points="333,254 345,258 339,264 327,260" fill="#20312a"/></g>
+<g><title>2026-05-15: 0 contributions</title><polygon points="348,254 360,258 354,264 342,260" fill="#20312a"/></g>
+<g><title>2026-05-22: 0 contributions</title><polygon points="363,254 375,258 369,264 357,260" fill="#20312a"/></g>
+<g><title>2026-05-29: 0 contributions</title><polygon points="378,254 390,258 384,264 372,260" fill="#20312a"/></g>
+<g><title>2026-06-05: 0 contributions</title><polygon points="393,254 405,258 399,264 387,260" fill="#20312a"/></g>
+<g><title>2026-06-12: 0 contributions</title><polygon points="408,254 420,258 414,264 402,260" fill="#20312a"/></g>
+<g><title>2026-06-19: 0 contributions</title><polygon points="423,254 435,258 429,264 417,260" fill="#20312a"/></g>
+<g><title>2026-06-26: 0 contributions</title><polygon points="438,254 450,258 444,264 432,260" fill="#20312a"/></g>
+<g><title>2026-07-03: 0 contributions</title><polygon points="453,254 465,258 459,264 447,260" fill="#20312a"/></g>
+<g><title>2026-07-10: 0 contributions</title><polygon points="468,254 480,258 474,264 462,260" fill="#20312a"/></g>
+<g><title>2026-07-17: 0 contributions</title><polygon points="483,254 495,258 489,264 477,260" fill="#20312a"/></g>
+<g><title>2026-07-24: 0 contributions</title><polygon points="498,254 510,258 504,264 492,260" fill="#20312a"/></g>
+<g><title>2026-07-31: 0 contributions</title><polygon points="513,254 525,258 519,264 507,260" fill="#20312a"/></g>
+<g><title>2026-08-07: 0 contributions</title><polygon points="528,254 540,258 534,264 522,260" fill="#20312a"/></g>
+<g><title>2026-08-14: 0 contributions</title><polygon points="543,254 555,258 549,264 537,260" fill="#20312a"/></g>
+<g><title>2026-08-21: 0 contributions</title><polygon points="558,254 570,258 564,264 552,260" fill="#20312a"/></g>
+<g><title>2026-08-28: 0 contributions</title><polygon points="573,254 585,258 579,264 567,260" fill="#20312a"/></g>
+<g><title>2026-09-04: 0 contributions</title><polygon points="588,254 600,258 594,264 582,260" fill="#20312a"/></g>
+<g><title>2026-09-11: 0 contributions</title><polygon points="603,254 615,258 609,264 597,260" fill="#20312a"/></g>
+<g><title>2026-09-18: 0 contributions</title><polygon points="618,254 630,258 624,264 612,260" fill="#20312a"/></g>
+<g><title>2026-09-25: 0 contributions</title><polygon points="633,254 645,258 639,264 627,260" fill="#20312a"/></g>
+<g><title>2026-10-02: 0 contributions</title><polygon points="648,254 660,258 654,264 642,260" fill="#20312a"/></g>
+<g><title>2026-10-09: 0 contributions</title><polygon points="663,254 675,258 669,264 657,260" fill="#20312a"/></g>
+<g><title>2026-10-16: 0 contributions</title><polygon points="678,254 690,258 684,264 672,260" fill="#20312a"/></g>
+<g><title>2026-10-23: 0 contributions</title><polygon points="693,254 705,258 699,264 687,260" fill="#20312a"/></g>
+<g><title>2026-10-30: 0 contributions</title><polygon points="708,254 720,258 714,264 702,260" fill="#20312a"/></g>
+<g><title>2026-11-06: 0 contributions</title><polygon points="723,254 735,258 729,264 717,260" fill="#20312a"/></g>
+<g><title>2026-11-13: 0 contributions</title><polygon points="738,254 750,258 744,264 732,260" fill="#20312a"/></g>
+<g><title>2026-11-20: 0 contributions</title><polygon points="753,254 765,258 759,264 747,260" fill="#20312a"/></g>
+<g><title>2026-11-27: 0 contributions</title><polygon points="768,254 780,258 774,264 762,260" fill="#20312a"/></g>
+<g><title>2026-12-04: 0 contributions</title><polygon points="783,254 795,258 789,264 777,260" fill="#20312a"/></g>
+<g><title>2026-12-11: 0 contributions</title><polygon points="798,254 810,258 804,264 792,260" fill="#20312a"/></g>
+<g><title>2026-12-18: 0 contributions</title><polygon points="813,254 825,258 819,264 807,260" fill="#20312a"/></g>
+<polygon points="840,213 834,219 834,264 840,258" fill="#12462d"/>
+<polygon points="822,215 834,219 834,264 822,260" fill="#256a43"/>
+<g><title>2026-12-25: 8 contributions</title><polygon points="828,209 840,213 834,219 822,215" fill="#89e5a6"/></g>
+<g><title>2025-12-27: 0 contributions</title><polygon points="52,267 64,271 58,277 46,273" fill="#20312a"/></g>
+<g><title>2026-01-03: 0 contributions</title><polygon points="67,267 79,271 73,277 61,273" fill="#20312a"/></g>
+<g><title>2026-01-10: 0 contributions</title><polygon points="82,267 94,271 88,277 76,273" fill="#20312a"/></g>
+<g><title>2026-01-17: 0 contributions</title><polygon points="97,267 109,271 103,277 91,273" fill="#20312a"/></g>
+<g><title>2026-01-24: 0 contributions</title><polygon points="112,267 124,271 118,277 106,273" fill="#20312a"/></g>
+<g><title>2026-01-31: 0 contributions</title><polygon points="127,267 139,271 133,277 121,273" fill="#20312a"/></g>
+<g><title>2026-02-07: 0 contributions</title><polygon points="142,267 154,271 148,277 136,273" fill="#20312a"/></g>
+<g><title>2026-02-14: 0 contributions</title><polygon points="157,267 169,271 163,277 151,273" fill="#20312a"/></g>
+<g><title>2026-02-21: 0 contributions</title><polygon points="172,267 184,271 178,277 166,273" fill="#20312a"/></g>
+<g><title>2026-02-28: 0 contributions</title><polygon points="187,267 199,271 193,277 181,273" fill="#20312a"/></g>
+<g><title>2026-03-07: 0 contributions</title><polygon points="202,267 214,271 208,277 196,273" fill="#20312a"/></g>
+<g><title>2026-03-14: 0 contributions</title><polygon points="217,267 229,271 223,277 211,273" fill="#20312a"/></g>
+<g><title>2026-03-21: 0 contributions</title><polygon points="232,267 244,271 238,277 226,273" fill="#20312a"/></g>
+<g><title>2026-03-28: 0 contributions</title><polygon points="247,267 259,271 253,277 241,273" fill="#20312a"/></g>
+<g><title>2026-04-04: 0 contributions</title><polygon points="262,267 274,271 268,277 256,273" fill="#20312a"/></g>
+<g><title>2026-04-11: 0 contributions</title><polygon points="277,267 289,271 283,277 271,273" fill="#20312a"/></g>
+<g><title>2026-04-18: 0 contributions</title><polygon points="292,267 304,271 298,277 286,273" fill="#20312a"/></g>
+<g><title>2026-04-25: 0 contributions</title><polygon points="307,267 319,271 313,277 301,273" fill="#20312a"/></g>
+<g><title>2026-05-02: 0 contributions</title><polygon points="322,267 334,271 328,277 316,273" fill="#20312a"/></g>
+<g><title>2026-05-09: 0 contributions</title><polygon points="337,267 349,271 343,277 331,273" fill="#20312a"/></g>
+<g><title>2026-05-16: 0 contributions</title><polygon points="352,267 364,271 358,277 346,273" fill="#20312a"/></g>
+<g><title>2026-05-23: 0 contributions</title><polygon points="367,267 379,271 373,277 361,273" fill="#20312a"/></g>
+<g><title>2026-05-30: 0 contributions</title><polygon points="382,267 394,271 388,277 376,273" fill="#20312a"/></g>
+<g><title>2026-06-06: 0 contributions</title><polygon points="397,267 409,271 403,277 391,273" fill="#20312a"/></g>
+<g><title>2026-06-13: 0 contributions</title><polygon points="412,267 424,271 418,277 406,273" fill="#20312a"/></g>
+<g><title>2026-06-20: 0 contributions</title><polygon points="427,267 439,271 433,277 421,273" fill="#20312a"/></g>
+<g><title>2026-06-27: 0 contributions</title><polygon points="442,267 454,271 448,277 436,273" fill="#20312a"/></g>
+<g><title>2026-07-04: 0 contributions</title><polygon points="457,267 469,271 463,277 451,273" fill="#20312a"/></g>
+<g><title>2026-07-11: 0 contributions</title><polygon points="472,267 484,271 478,277 466,273" fill="#20312a"/></g>
+<g><title>2026-07-18: 0 contributions</title><polygon points="487,267 499,271 493,277 481,273" fill="#20312a"/></g>
+<g><title>2026-07-25: 0 contributions</title><polygon points="502,267 514,271 508,277 496,273" fill="#20312a"/></g>
+<g><title>2026-08-01: 0 contributions</title><polygon points="517,267 529,271 523,277 511,273" fill="#20312a"/></g>
+<g><title>2026-08-08: 0 contributions</title><polygon points="532,267 544,271 538,277 526,273" fill="#20312a"/></g>
+<g><title>2026-08-15: 0 contributions</title><polygon points="547,267 559,271 553,277 541,273" fill="#20312a"/></g>
+<g><title>2026-08-22: 0 contributions</title><polygon points="562,267 574,271 568,277 556,273" fill="#20312a"/></g>
+<g><title>2026-08-29: 0 contributions</title><polygon points="577,267 589,271 583,277 571,273" fill="#20312a"/></g>
+<g><title>2026-09-05: 0 contributions</title><polygon points="592,267 604,271 598,277 586,273" fill="#20312a"/></g>
+<g><title>2026-09-12: 0 contributions</title><polygon points="607,267 619,271 613,277 601,273" fill="#20312a"/></g>
+<g><title>2026-09-19: 0 contributions</title><polygon points="622,267 634,271 628,277 616,273" fill="#20312a"/></g>
+<g><title>2026-09-26: 0 contributions</title><polygon points="637,267 649,271 643,277 631,273" fill="#20312a"/></g>
+<g><title>2026-10-03: 0 contributions</title><polygon points="652,267 664,271 658,277 646,273" fill="#20312a"/></g>
+<g><title>2026-10-10: 0 contributions</title><polygon points="667,267 679,271 673,277 661,273" fill="#20312a"/></g>
+<g><title>2026-10-17: 0 contributions</title><polygon points="682,267 694,271 688,277 676,273" fill="#20312a"/></g>
+<g><title>2026-10-24: 0 contributions</title><polygon points="697,267 709,271 703,277 691,273" fill="#20312a"/></g>
+<g><title>2026-10-31: 0 contributions</title><polygon points="712,267 724,271 718,277 706,273" fill="#20312a"/></g>
+<g><title>2026-11-07: 0 contributions</title><polygon points="727,267 739,271 733,277 721,273" fill="#20312a"/></g>
+<g><title>2026-11-14: 0 contributions</title><polygon points="742,267 754,271 748,277 736,273" fill="#20312a"/></g>
+<g><title>2026-11-21: 0 contributions</title><polygon points="757,267 769,271 763,277 751,273" fill="#20312a"/></g>
+<g><title>2026-11-28: 0 contributions</title><polygon points="772,267 784,271 778,277 766,273" fill="#20312a"/></g>
+<g><title>2026-12-05: 0 contributions</title><polygon points="787,267 799,271 793,277 781,273" fill="#20312a"/></g>
+<g><title>2026-12-12: 0 contributions</title><polygon points="802,267 814,271 808,277 796,273" fill="#20312a"/></g>
+<g><title>2026-12-19: 0 contributions</title><polygon points="817,267 829,271 823,277 811,273" fill="#20312a"/></g>
+<text x="28" y="294" fill="#91a69a" font-size="10" font-weight="normal">Dec</text>
+<text x="58" y="294" fill="#91a69a" font-size="10" font-weight="normal">Jan</text>
+<text x="118" y="294" fill="#91a69a" font-size="10" font-weight="normal">Feb</text>
+<text x="178" y="294" fill="#91a69a" font-size="10" font-weight="normal">Mar</text>
+<text x="253" y="294" fill="#91a69a" font-size="10" font-weight="normal">Apr</text>
+<text x="313" y="294" fill="#91a69a" font-size="10" font-weight="normal">May</text>
+<text x="388" y="294" fill="#91a69a" font-size="10" font-weight="normal">Jun</text>
+<text x="448" y="294" fill="#91a69a" font-size="10" font-weight="normal">Jul</text>
+<text x="508" y="294" fill="#91a69a" font-size="10" font-weight="normal">Aug</text>
+<text x="583" y="294" fill="#91a69a" font-size="10" font-weight="normal">Sep</text>
+<text x="643" y="294" fill="#91a69a" font-size="10" font-weight="normal">Oct</text>
+<text x="703" y="294" fill="#91a69a" font-size="10" font-weight="normal">Nov</text>
+<text x="778" y="294" fill="#91a69a" font-size="10" font-weight="normal">Dec</text>
+<text x="23" y="317" fill="#91a69a" font-size="10" font-weight="normal">LESS</text>
+<rect x="59" y="308" width="10" height="10" rx="2" fill="#20312a"/>
+<rect x="72" y="308" width="10" height="10" rx="2" fill="#145b3c"/>
+<rect x="85" y="308" width="10" height="10" rx="2" fill="#248858"/>
+<rect x="98" y="308" width="10" height="10" rx="2" fill="#4abb77"/>
+<rect x="111" y="308" width="10" height="10" rx="2" fill="#89e5a6"/>
+<text x="128" y="317" fill="#91a69a" font-size="10" font-weight="normal">MORE</text>
+<text x="648" y="317" fill="#91a69a" font-size="11" font-weight="normal">Source: GitHub GraphQL API</text>
+</g></svg>
