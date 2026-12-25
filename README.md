@@ -10,14 +10,14 @@
 
 ## Streak
 
-![GitHub contributions and streaks](img/streak-0d5031d4fca9.svg)
+![GitHub contributions and streaks](img/streak-f63c588aac12.svg)
 
 ## git activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/obregonia1/obregonia1/master/img/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/obregonia1/obregonia1/master/img/snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/obregonia1/obregonia1/master/img/snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="img/snake-dark-33fa0c73f561.svg">
+  <source media="(prefers-color-scheme: light)" srcset="img/snake-25d4228e9830.svg">
+  <img alt="github contribution grid snake animation" src="img/snake-25d4228e9830.svg">
 </picture>
 
 ## Languages
@@ -38,4 +38,4 @@
 
 ---
 
-<sub>Streak and language cards are generated from the <a href="https://docs.github.com/en/graphql">GitHub GraphQL API</a> by <a href="https://github.com/Ariha117/Ariha117/actions">GitHub Actions</a>. Language data measures bytes, not skill level. Streaks cover the trailing contribution-calendar year.</sub>
+<sub>Streak and language cards are generated from the <a href="https://docs.github.com/en/graphql">GitHub GraphQL API</a> by <a href="https://github.com/Ariha117/Ariha117/actions">GitHub Actions</a>. Snake animation: <a href="https://github.com/Platane/snk">Platane/snk</a>. Language data measures bytes, not skill level. Streaks cover the trailing contribution-calendar year.</sub>
