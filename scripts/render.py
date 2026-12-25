@@ -12,6 +12,7 @@ from urllib.request import Request, urlopen
 
 LOGIN = os.environ.get("PROFILE_USER", "Ariha117")
 OUT = Path("assets")
+IMG = Path("img")
 W = 900
 BG = "#0b1110"
 FG = "#d6e6db"
@@ -92,9 +93,9 @@ def polygon(points, color):
     return f'<polygon points="{" ".join(f"{x:g},{y:g}" for x,y in points)}" fill="{color}"/>'
 
 
-def save(filename, elements):
-    OUT.mkdir(exist_ok=True)
-    (OUT / filename).write_text("\n".join(elements + ["</g></svg>"]), encoding="utf-8")
+def save(filename, elements, folder=OUT):
+    folder.mkdir(exist_ok=True)
+    (folder / filename).write_text("\n".join(elements + ["</g></svg>"]), encoding="utf-8")
 
 
 def streaks(days):
@@ -111,6 +112,23 @@ def streaks(days):
             break
         current += 1
     return current, best
+
+
+def streak_card(calendar):
+    days = [d for week in calendar["weeks"] for d in week["contributionDays"]]
+    current, longest = streaks(days)
+    parts = svg(142, "GitHub contribution streaks")
+    parts += [text(23, 30, "GitHub Streak", 18, ACCENT, "bold"),
+              text(23, 51, "Contribution calendar / trailing year", 12, MUTED)]
+    stats = [("CONTRIBUTIONS", calendar["totalContributions"]),
+             ("CURRENT STREAK", f"{current} {'day' if current == 1 else 'days'}"),
+             ("LONGEST STREAK", f"{longest} {'day' if longest == 1 else 'days'}")]
+    for i, (label, value) in enumerate(stats):
+        x = 23 + i * 285
+        parts += [rect(x, 65, 274, 60, "#14221b", 6),
+                  text(x + 12, 84, label, 11, MUTED),
+                  text(x + 12, 111, value, 22, ACCENT, "bold")]
+    save("streak.svg", parts, IMG)
 
 
 def activity(calendar):
@@ -179,6 +197,7 @@ def languages(counts, colors):
                       rect(310,y-10,567,7,"#20312a",3),
                       rect(310,y-10,round(567*n/total,2),7,colors.get(name,MUTED),3)]
     save("languages.svg", parts)
+    save("languages.svg", parts, IMG)
 
 
 
@@ -187,18 +206,18 @@ def refresh_readme():
     readme = Path("README.md")
     content = readme.read_text(encoding="utf-8")
     versions = {}
-    for stem in ("activity", "languages"):
-        data = (OUT / f"{stem}.svg").read_bytes()
+    for stem in ("streak", "languages"):
+        data = (IMG / f"{stem}.svg").read_bytes()
         digest = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()[:12]
-        version = OUT / f"{stem}-{digest}.svg"
-        pattern = rf"(?<=\()assets/{stem}(?:-[0-9a-f]{{12}})?\.svg(?=\))"
+        version = IMG / f"{stem}-{digest}.svg"
+        pattern = rf"(?<=\()img/{stem}(?:-[0-9a-f]{{12}})?\.svg(?=\))"
         content, count = re.subn(pattern, version.as_posix(), content)
-        if count != 1:
-            raise RuntimeError(f"Expected one README image reference for {stem}, found {count}")
+        if count == 0:
+            continue
         versions[stem] = (version, data)
     for stem, (version, data) in versions.items():
         version.write_bytes(data)
-        for path in OUT.glob(f"{stem}-*.svg"):
+        for path in IMG.glob(f"{stem}-*.svg"):
             if path != version and re.fullmatch(rf"{stem}-[0-9a-f]{{12}}\.svg", path.name):
                 path.unlink()
     readme.write_text(content, encoding="utf-8")
@@ -208,5 +227,6 @@ if __name__ == "__main__":
     calendar = get_calendar()
     counts, colors = get_languages()
     activity(calendar)
+    streak_card(calendar)
     languages(counts, colors)
     refresh_readme()
