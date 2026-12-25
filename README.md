@@ -23,11 +23,11 @@ ariha@localhost:~$ _
 
 ## `$ git activity`
 
-[![GitHub activity and contribution calendar](assets/activity.svg)](https://github.com/Ariha117)
+[![GitHub activity and contribution calendar](assets/activity-05bd62f90326.svg)](https://github.com/Ariha117)
 
 ## `$ analyze --languages`
 
-![Languages by bytes in public owned non-fork repositories](assets/languages.svg)
+![Languages by bytes in public owned non-fork repositories](assets/languages-cc934559aa38.svg)
 
 ## `$ ls ~/toolbox`
 
