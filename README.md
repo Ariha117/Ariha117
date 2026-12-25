@@ -1,5 +1,3 @@
-<img width="644" height="770" alt="image" src="https://github.com/user-attachments/assets/2c22b63c-a3ea-4e9d-b664-17127d9c4768" /><h1 align="center">Ariha / Ariha117</h1>
-
 <div align="center">
 
 `competitive programming` · `linux & infrastructure` · `security learning`
