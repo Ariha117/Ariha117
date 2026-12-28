@@ -15,9 +15,9 @@
 ## git activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="img/snake-dark-998b9a118f7f.svg">
-  <source media="(prefers-color-scheme: light)" srcset="img/snake-d61a8f400fa7.svg">
-  <img alt="github contribution grid snake animation" src="img/snake-d61a8f400fa7.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="img/snake-dark-0582fedc4bf4.svg">
+  <source media="(prefers-color-scheme: light)" srcset="img/snake-a1303a935ec2.svg">
+  <img alt="github contribution grid snake animation" src="img/snake-a1303a935ec2.svg">
 </picture>
 
 ## Languages
