@@ -10,14 +10,14 @@
 
 ## Streak
 
-![GitHub contributions and streaks](img/streak-26524bc3c2fc.svg)
+![GitHub contributions and streaks](img/streak-a8c7857e5741.svg)
 
 ## git activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="img/snake-dark-ebde9c0fd9eb.svg">
-  <source media="(prefers-color-scheme: light)" srcset="img/snake-6bfde4c8dc54.svg">
-  <img alt="github contribution grid snake animation" src="img/snake-6bfde4c8dc54.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="img/snake-dark-e1d76c3dac11.svg">
+  <source media="(prefers-color-scheme: light)" srcset="img/snake-609e58abee89.svg">
+  <img alt="github contribution grid snake animation" src="img/snake-609e58abee89.svg">
 </picture>
 
 ## Languages
